@@ -155,7 +155,7 @@ curl -X PATCH http://localhost:3000/api/tickets/1/close \
   -H "x-staff-key: helpDesk-staff-key"
 ```
 
-## Deploying to Vercel
+## Deploying to Vercel.
 
 This project includes [api/index.ts](api/index.ts) and [vercel.json](vercel.json) for deploying as a Vercel Serverless Function:
 
