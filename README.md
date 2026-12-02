@@ -1,6 +1,6 @@
 # Helpdesk Lite
 
-A lightweight helpdesk ticket management REST API built with [NestJS](https://nestjs.com/) (v12), TypeScript, and ESM.
+A lightweight helpdesk ticket management REST API built with [NestJS](https://nestjs.com/) (v12), TypeScript, and ESM as practice project.
 
 ## Tech Stack
 
