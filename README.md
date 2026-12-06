@@ -160,6 +160,6 @@ curl -X PATCH http://localhost:3000/api/tickets/1/close \
 This project includes [api/index.ts](api/index.ts) and [vercel.json](vercel.json) for deploying as a Vercel Serverless Function:
 
 1. Push the repository to GitHub and import it in [Vercel](https://vercel.com), or run `vercel --prod` with the Vercel CLI.
-2. All routes are rewritten to `/api` via `vercel.json`, serving endpoints under `/api/tickets` and Swagger UI at `/docs` (loading Swagger UI assets from CDN when `VERCEL` is set).
+2. All routes are rewritten to `/api` via `vercel.json`, serving endpoints under `/api/tickets` and Swagger UI at `/docs` (loading Swagger UI assets from CDN when `VERCEL` is set)..
 
 > **Note:** `TicketsService` currently uses an in-memory array, so ticket data resets on serverless cold starts. For persistent storage in production, connect a local or clude database.
