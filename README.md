@@ -126,13 +126,13 @@ All routes are prefixed with `/api` and validated globally using `ValidationPipe
 
 Tickets are stored in memory and seeded with 3 sample tickets on startup.
 
-| Method | Endpoint | Description | Auth / Guard |
-| --- | --- | --- | --- |
-| `GET` | `/api/tickets` | List all tickets (optional `?status=open\|closed&priority=low\|medium\|high`) | Public |
-| `GET` | `/api/tickets/:id` | Get a single ticket by numeric `id` | Public |
-| `POST` | `/api/tickets` | Create a new ticket (`title`, `description`, `priority`) | Public |
-| `PATCH` | `/api/tickets/:id` | Update an open ticket (`title`, `description`, `priority`) | Public |
-| `PATCH` | `/api/tickets/:id/close` | Close an open ticket | `StaffGuard` |
+| Method  | Endpoint                 | Description                                                                   | Auth / Guard |
+| ------- | ------------------------ | ----------------------------------------------------------------------------- | ------------ |
+| `GET`   | `/api/tickets`           | List all tickets (optional `?status=open\|closed&priority=low\|medium\|high`) | Public       |
+| `GET`   | `/api/tickets/:id`       | Get a single ticket by numeric `id`                                           | Public       |
+| `POST`  | `/api/tickets`           | Create a new ticket (`title`, `description`, `priority`)                      | Public       |
+| `PATCH` | `/api/tickets/:id`       | Update an open ticket (`title`, `description`, `priority`)                    | Public       |
+| `PATCH` | `/api/tickets/:id/close` | Close an open ticket                                                          | `StaffGuard` |
 
 ### Staff Authorization
 
@@ -160,6 +160,6 @@ curl -X PATCH http://localhost:3000/api/tickets/1/close \
 This project includes [api/index.ts](api/index.ts) and [vercel.json](vercel.json) for deploying as a Vercel Serverless Function:
 
 1. Push the repository to GitHub and import it in [Vercel](https://vercel.com), or run `vercel --prod` with the Vercel CLI.
-2. All routes are rewritten to `/api` via `vercel.json`, serving endpoints under `/api/tickets` and Swagger UI at `/docs` (loading Swagger UI assets from CDN when `VERCEL` is set)..
+2. All routes are rewritten to `/api` via `vercel.json`, serving endpoints under `/api/tickets` and Swagger UI at `/docs` (loading Swagger UI assets from CDN when `VERCEL` is set).
 
 > **Note:** `TicketsService` currently uses an in-memory array, so ticket data resets on serverless cold starts. For persistent storage in production, connect a local or clude database.
